@@ -7,7 +7,8 @@
 {"id":"sheet-google","type":"link","x":1040,"y":0,"width":440,"height":320,"title":"Google Sheets API sample: class data","url":"https://docs.google.com/spreadsheets/d/1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms/edit"},
 {"id":"table-csv","type":"file","x":0,"y":440,"width":560,"height":320,"file":".horsemen/media/live-check.csv"},
 {"id":"vid-vimeo","type":"link","x":520,"y":0,"width":480,"height":320,"title":"Vimeo player demo (Vimeo staff)","url":"https://vimeo.com/76979871"},
-{"id":"vid-youtube","type":"link","x":0,"y":0,"width":480,"height":320,"title":"Big Buck Bunny (Blender Foundation, YouTube)","url":"https://www.youtube.com/watch?v=aqz-KE-bpKQ"}
+{"id":"vid-youtube","type":"link","x":0,"y":0,"width":480,"height":320,"title":"Big Buck Bunny (Blender Foundation, YouTube)","url":"https://www.youtube.com/watch?v=aqz-KE-bpKQ"},
+{"id":"wNteRMnkiaEs","type":"text","x":534,"y":789,"width":320,"height":140,"text":"Live save check 2026-12-02"}
 ],
 "edges":[
 {"id":"e-data","fromNode":"sheet-google","toNode":"table-csv","label":"same idea, in the repository"}
